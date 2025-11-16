@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="sv">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Croissant Blog</title>
+    <link href="./dist/output.css" rel="stylesheet">
+</head>
+
+<body 
+	class="
+		bg-neutral-700
+		text-white
+		font-heading       /* Använder ditt custom-typsnitt för rubriker som standard för body */
+	"
+>
+
+	<header 
+		class="
+			h-[100vh]
+			bg-cover           /* Skalar bilden så att den täcker hela ytan */
+			bg-center          /* Centrerar bilden */
+		" 
+		style="background-image: url('images/croissant-header.png');"
+	>
+        
+		<div 
+			class="
+				h-full             /* Tar upp hela höjden av headern */
+				w-full             /* Tar upp hela bredden */
+				bg-black           /* Sätter bakgrunden till svart */
+				bg-opacity-30      /* Gör bakgrunden 30% genomskinlig */
+				flex               /* Gör elementet till en flex-container */
+				flex-col           /* Stacker barn-elementen vertikalt */
+				justify-center     /* Centrerar barn-elementen vertikalt */
+				items-center       /* Centrerar barn-elementen horisontellt */
+				p-4                /* Lägger till padding runt om */
+			"
+		>
+            
+			<p 
+				class="
+					text-xl            /* Textstorlek: Extra large */
+					sm:text-2xl        /* På små skärmar (sm) och uppåt: textstorlek 2xl */
+					tracking-widest    /* Mycket brett avstånd mellan bokstäverna */
+					uppercase          /* Alla bokstäver versaler */
+					mb-2               /* Margin bottom: 2 enheter */
+					font-antique     /* Använder Bacasime Antique typsnittet */
+				"
+			>
+				A crispy little
+			</p>
+            
+			<h1 
+				class="
+					text-6xl           /* Textstorlek: Mycket stor */
+					sm:text-8xl        /* På små skärmar (sm) och uppåt: ännu större */
+					font-bold          /* Gör texten fet */
+					tracking-tight     /* Minskar avståndet mellan bokstäverna */
+					mb-1               /* Margin bottom: 1 enhet */
+				"
+			>
+				CROISSANT
+			</h1>
+            
+			<p 
+				class="
+					text-lg            /* Textstorlek: Large */
+					sm:text-xl         /* På små skärmar (sm) och uppåt: textstorlek xl */
+					font-antique       /* Använder Bacasime Antique typsnittet */
+				"
+			>
+				blog
+			</p>
+		</div>
+
+	</header>
+
+	<section 
+		class="
+			max-w-7xl          /* Maximal bredd: 7xl (begränsar hur bred sektionen blir) */
+			mx-auto            /* Margin X (vänster/höger): auto (centrerar sektionen) */
+			py-16              /* Padding Y (topp/botten): 16 enheter (ger luft) */
+			px-4               /* Padding X (vänster/höger): 4 enheter (för att se bra ut på mobilen) */
+		"
+	>
+			
+		<h2 class="text-center text-4xl font-light mb-2">Fillings or not?</h2>
+		<p class="text-center text-sm mb-10 font-antique text-gray-300">June 16th 15:10</p>
+
+		<div 
+			class="
+				flex               /* Gör till flex-container */
+				flex-col           /* Standard (mobil): Stacker elementen vertikalt */
+				md:flex-row        /* På medium skärmar (md) och uppåt: Visar elementen horisontellt */
+				items-start        /* Justerar elementen i toppen */
+				md:space-x-12      /* Avstånd mellan elementen (endast på md och uppåt) */
+			"
+		>
+					
+			<div 
+				class="
+					md:w-1/2           /* På medium skärmar: Tar upp 50% av bredden */
+					mb-8               /* Margin bottom för mobilvy */
+					md:mb-0            /* Tar bort margin bottom på desktop */
+				"
+			>
+				<p class="leading-relaxed mb-4 text-gray-200">
+					Af subway tile typewriter fanny pack tacos selvage shaman cloud bread yes pls. Food truck bitters craft beer seester, sartorial helvetica air plant quinoa sriracha adaptogen hell of pinterest narwhal solarponk hella aesthetic pok pok tattooed.
+				</p>
+				<p class="leading-relaxed text-gray-200">
+					Actually kinfolk, jianbing whatever. Pour over vexillologist sus taxidermy portland yr mukbang. Hummel tum heirloom post-ironic cardigan knutsgård bicycle rights asymmetrical franzen kombucha helvetica.
+				</p>
+			</div>
+			
+			<div class="md:w-1/2">
+				<img 
+					src="images/croissant-fillings.png" 
+					alt="Croissants in a display tray" 
+					class="
+						w-full             /* Får bilden att ta upp 100% av sin container */
+						h-auto             /* Bibehåller proportionerna */
+						object-cover       /* Ser till att bilden fyller ut containern utan att sträckas */
+					"
+				>
+			</div>
+
+		</div>
+	</section>
+
+	<section 
+		class="
+			max-w-7xl 
+			mx-auto 
+			py-16 
+			px-4
+		"
+	>
+			
+		<h2 class="text-center text-4xl font-light mb-2">Toppings? Yes</h2>
+		<p class="text-center text-sm mb-10 font-antique text-gray-300">June 16th 15:10</p>
+
+		<div 
+			class="
+				flex                   /* Gör till flex-container */
+				flex-col               /* Standard (mobil): Stacker elementen vertikalt */
+				md:flex-row-reverse    /* På medium skärmar och uppåt: Visar horisontellt OCH vänder ordningen */
+				items-start            /* Justerar elementen i toppen */
+				md:space-x-reverse     /* Vänder på 'space-x' riktningen (viktigt när man använder reverse) */
+				md:space-x-12          /* Lägger till avstånd mellan elementen */
+			"
+		>
+					
+			<div 
+				class="
+					md:w-1/2 
+					mb-8 
+					md:mb-0
+				"
+			>
+				<p class="leading-relaxed mb-4 text-gray-200">
+					Af subway tile typewriter fanny pack tacos selvage shaman cloud bread yes plz. Food truck bitters craft beer seester, sartorial helvetica air plant quinoa sriracha adaptogen hell of pinterest narwhal solarponk hella aesthetic pok pok tattooed.
+				</p>
+				<p class="leading-relaxed text-gray-200">
+					Actually kinfolk, jianbing whatever. Pour over vexillologist sus taxidermy portland yr mukbang. Hummel tum heirloom post-ironic cardigan knutsgård bicycle rights asymmetrical franzen kombucha helvetica.
+				</p>
+			</div>
+				
+			<div 
+				class="
+					md:w-1/2 
+					flex 
+					justify-center     /* Centrerar bilden horisontellt i mobilvy */
+					md:justify-start   /* Vänsterjusterar bilden på desktop */
+				"
+			>
+				<img 
+					src="images/croissant-toppings.png" 
+					alt="Three different types of croissants stacked" 
+					class="
+						w-full                 
+						max-w-sm           /* Begränsar den maximala bredden för bilden (anpassa vid behov) */
+						h-auto 
+						object-cover
+					"
+				>
+			</div>
+
+		</div>
+	</section>
+
+</body>
+</html>
